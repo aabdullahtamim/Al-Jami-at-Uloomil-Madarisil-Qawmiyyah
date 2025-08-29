@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/*  */
+
+/* AOS */
+@import "aos/dist/aos.css";
+
+.idHover:hover {
+    background-color: aqua;
+
+    & {
+        transition: all linear 1s;
+    }
+
+    .forHover {
+        background-color: rgb(49, 203, 49);
+
+        & {
+            transition: all ease 1s;
+        }
+    }
+}
